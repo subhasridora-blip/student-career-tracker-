@@ -1,0 +1,44 @@
+/* Dashboard Heading */
+h2{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Card Container */
+.card-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card{
+    width: 220px;
+    height: 140px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    text-align: center;
+    padding-top: 20px;
+    transition: 0.3s;
+}
+
+/* Hover Effect */
+.card:hover{
+    transform: translateY(-8px);
+}
+
+/* Card Heading */
+.card h3{
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Card Number */
+.card p{
+    font-size: 32px;
+    font-weight: bold;
+    color: #4CAF50;
+}
